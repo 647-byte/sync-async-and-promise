@@ -1,0 +1,6 @@
+id: 345
+name: chaim
+salary: 13500
+id: 345
+name: chaim
+salary: 13500

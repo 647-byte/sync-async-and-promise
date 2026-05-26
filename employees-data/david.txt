@@ -1,0 +1,6 @@
+id: 123
+name: david
+salary: 10200
+id: 123
+name: david
+salary: 10200
